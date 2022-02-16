@@ -2,6 +2,7 @@
 A vec2 (short for vector2) is a class that represents a point in Cartesian space.
 ### Definitions:
 `vec2(x: float, y: float)`
+**TODO: Accept lists or tuples as inputs**
 ### Attributes:
  * `x`: the X position
  * `y`: the Y position
